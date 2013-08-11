@@ -1,1 +1,1 @@
-Welcome to the dotfiles wiki!
+* [Scala](https://github.com/yatskevich/dotfiles/wiki/Scala)
