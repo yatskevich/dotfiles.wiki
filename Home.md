@@ -1,4 +1,4 @@
-* [OS X](wiki/OS_X)
+* [OS X](wiki/OS-X)
 * [Scala](wiki/Scala)
 * [git](wiki/git)
 * [ElasticSearch](wiki/ElasticSearch)
