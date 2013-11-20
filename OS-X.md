@@ -7,6 +7,11 @@ Seems to be the most correct way to put `/usr/local/bin` before `/usr/bin` in zs
     ```sh
     sudo scutil --set HostName yatskevich.local
     ```
+* Add TextMate binary to PATH
+
+    ```
+    ln -s /Applications/TextMate.app/Contents/Resources/mate /usr/local/bin/mate
+    ```
 * set file visibility bit
 
     ```sh
